@@ -6,13 +6,13 @@ This project investigates the detection of rare signal events associated with ne
 
 Using data from the Majorana Demonstrator experiment and previously developed waveform classification and energy regression models, we construct a Bayesian mixture model to estimate an unknown number of planted NLDBD events within a background energy spectrum.
 
-The project demonstrates how statistical inference can recover hidden physical quantities from indirect and noisy measurements.
+The project demonstrates how statistical inference can recover hidden physical quantities from hidden measurements.
 
 ## Research Objectives
 
 - Distinguish signal-like events from background-like events using waveform classification.
 - Estimate the expected NLDBD energy distribution through Gaussian calibration and linear interpolation.
-- Construct a probabilistic mixture model accounting for multiple background components.
+- Construct a probabilistic mixture model for multiple background components.
 - Estimate unknown event yields using Markov Chain Monte Carlo (MCMC).
 - Quantify statistical uncertainty and assess experimental sensitivity.
 
