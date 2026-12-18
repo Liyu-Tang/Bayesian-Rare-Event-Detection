@@ -100,7 +100,7 @@ All four parameters achieved R-hat values below 1.003 and bulk effective sample 
 
 ### Additional Collaborative Results
 
-Group analysis extended the Bayesian model to estimate credible upper limits, experimental sensitivity, and discovery significance.
+Group analysis extended the Bayesian model to estimate credible upper limits, experimental sensitivity, and signal significance.
 
 | Metric | Result |
 |---|---:|
