@@ -32,7 +32,7 @@ The data are divided into four samples:
 ### 1. Energy Calibration and Signal Modeling
 
 - Applied Gaussian fitting with a constant background component to known calibration peaks.
-- Improved the fitting procedure using bin-integrated Gaussian distributions and weighted least squares.
+- Improved the fitting procedure using Gaussian distributions and weighted least squares.
 - Estimated parameter uncertainties from the covariance matrices of the fitted models.
 - Constructed the expected NLDBD signal probability density function at 2039 keV through linear interpolation.
 
@@ -41,7 +41,7 @@ The data are divided into four samples:
 - Implemented sideband subtraction to account for continuum background contributions underneath calibration peaks.
 - Estimated the true positive rate (TPR) and false positive rate (FPR).
 - Optimized the classification threshold using Youden's index.
-- Constructed normalized energy templates and calculated component-specific selection efficiencies.
+- Constructed normalized energy distributions and calculated selection efficiencies for each sample.
 
 ### 3. Bayesian Statistical Modeling
 
@@ -60,7 +60,7 @@ where:
 - $\epsilon_j$ represents its selection efficiency.
 - $P_{j,i}$ represents its probability of falling into energy bin $i$ after the classification cut.
 
-A binned Poisson likelihood was combined with informative Gaussian priors and uniform priors to construct the joint posterior distribution.
+A binned Poisson likelihood was combined with Gaussian priors and uniform priors to construct the joint posterior distribution.
 
 ### 4. Markov Chain Monte Carlo
 
