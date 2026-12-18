@@ -108,7 +108,7 @@ Group analysis extended the Bayesian model to estimate credible upper limits, ex
 | Expected experimental sensitivity | 5.29 ± 0.08 events |
 | Estimated signal significance | Approximately 2.5σ |
 
-These results characterize a planted rare signal in a simplified experimental analysis and do not constitute a physical discovery of NLDBD.
+This study estimates an unknown number of injected NLDBD signal events within a background-dominated energy spectrum.
 
 ## Personal Contributions
 
