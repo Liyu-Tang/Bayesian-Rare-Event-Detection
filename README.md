@@ -125,8 +125,7 @@ These contributions correspond primarily to Sections 3.1–3.5 of the original p
 
 - Uncertainty quantification for TPR, FPR, and calibration parameters.
 - Posterior predictive checks and model goodness-of-fit assessment.
-- Hierarchical Bayesian modeling and uncertainty propagation.
-- Comparison of MCMC with alternative inference methods.
+- Comparison of MCMC with alternate inference methods.
 - Sensitivity analysis of prior distributions and model assumptions.
 
 ## Tools and Technologies
