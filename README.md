@@ -140,7 +140,7 @@ These contributions correspond primarily to Sections 3.1–3.5 of the original p
 
 ## Authors and Acknowledgments
 
-This project originated as a collaborative research-oriented course project for DSC 291 at the University of California, San Diego, in Fall 2026.
+This project originated as a collaborative course project for DSC 291 at the University of California, San Diego, in Fall 2026.
 
 **Authors:** Li Yu Tang, Ethan Spraggon, and Eric Oberholtz.
 
