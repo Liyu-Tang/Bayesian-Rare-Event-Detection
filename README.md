@@ -4,7 +4,7 @@
 
 This project investigates the detection of rare signal events associated with neutrinoless double-beta decay (NLDBD) using machine learning, statistical modeling, and Bayesian inference.
 
-Using data from the Majorana Demonstrator experiment and previously developed waveform classification and energy regression models, we construct a Bayesian mixture model to estimate an unknown number of planted NLDBD events within a background energy spectrum.
+Using data from the Majorana Demonstrator experiment and previously developed waveform classification and energy regression models, we construct a Bayesian mixture model to estimate an unknown number of NLDBD events within a background energy spectrum.
 
 The project demonstrates how statistical inference can recover hidden physical quantities from hidden measurements.
 
@@ -25,7 +25,7 @@ The data are divided into four samples:
 - **Sample A:** Reference component containing a signal-enriched calibration peak at 1592 keV.
 - **Sample B:** Reference component containing a background-enriched calibration peak at 2103 keV.
 - **Sample C:** Additional background reference component.
-- **Target:** A mixture of Samples A, B, and C with an unknown number of planted NLDBD events.
+- **Target:** A mixture of Samples A, B, and C with an unknown number of NLDBD events.
 
 ## Methodology
 
