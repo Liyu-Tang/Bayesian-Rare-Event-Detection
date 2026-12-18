@@ -147,7 +147,6 @@ Potential extensions to the original analysis include:
 - ArviZ
 - Bayesian Statistics
 - Monte Carlo Methods
-- Numerical Optimization
 
 ## Authors and Acknowledgments
 
