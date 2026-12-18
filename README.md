@@ -112,31 +112,22 @@ These results characterize a planted rare signal in a simplified experimental an
 
 ## Personal Contributions
 
-My primary contributions focused on developing and implementing the statistical inference pipeline, from initial energy spectrum analysis through Bayesian posterior sampling and convergence diagnostics.
+Developed the statistical inference pipeline from energy spectrum analysis through Bayesian posterior estimation, including:
 
-Specifically:
-
-- Energy spectrum construction and exploratory analysis.
-- Gaussian peak fitting and calibration uncertainty estimation.
-- NLDBD signal modeling through linear interpolation.
-- Sideband subtraction and classification threshold optimization.
-- Energy template construction and selection efficiency estimation.
+- Gaussian peak fitting, energy calibration, and NLDBD signal modeling.
+- Sideband subtraction, classification threshold optimization, and energy template construction.
 - Bayesian mixture modeling with a binned Poisson likelihood.
-- Metropolis-Hastings MCMC implementation.
-- Posterior parameter estimation and convergence diagnostics.
+- Metropolis-Hastings MCMC implementation and convergence diagnostics.
 
 These contributions correspond primarily to Sections 3.1–3.5 of the original project report.
 
 ## Future Research Directions
 
-Potential extensions to the original analysis include:
-
-- Quantifying uncertainties in TPR and FPR estimates.
-- Performing posterior predictive checks and goodness-of-fit analysis.
-- Propagating calibration and selection efficiency uncertainties into the Bayesian model.
-- Investigating hierarchical Bayesian modeling.
-- Comparing MCMC with alternative statistical inference methods.
-- Evaluating robustness to prior distributions and model assumptions.
+- Uncertainty quantification for TPR, FPR, and calibration parameters.
+- Posterior predictive checks and model goodness-of-fit assessment.
+- Hierarchical Bayesian modeling and uncertainty propagation.
+- Comparison of MCMC with alternative inference methods.
+- Sensitivity analysis of prior distributions and model assumptions.
 
 ## Tools and Technologies
 
