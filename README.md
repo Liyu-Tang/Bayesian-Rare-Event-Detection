@@ -151,7 +151,7 @@ Potential extensions to the original analysis include:
 
 ## Authors and Acknowledgments
 
-This project was originally developed collaboratively for DSC 291 at the University of California, San Diego, in Fall 2026.
+This project originated as a collaborative research-oriented course project for DSC 291 at the University of California, San Diego, in Fall 2026.
 
 **Authors:** Li Yu Tang, Ethan Spraggon, and Eric Oberholtz.
 
